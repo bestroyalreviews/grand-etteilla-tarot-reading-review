@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bestroyalreviews.github.io/grand-etteilla-tarot-reading-review/sitemap.xml
